@@ -1,0 +1,29 @@
+# data
+
+data/*
+data/dev/
+data/output/
+!data/sample/
+!data/sample/**
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+
+#Enviroment
+.env
+
+# spark
+spark-warehouse/
+*.crc
+_SUCCESS
+metastore_db/
+derby.log
+
+#OS
+
+.DS_Store
+Thumbs.db
